@@ -1,32 +1,32 @@
 {
-  "generated_utc": "2026-12-17T16:55:53Z",
+  "generated_utc": "2026-12-17T21:29:24Z",
   "run_date": "2026-12-17",
   "complete": true,
   "days_ok": 7,
-  "days_fresh": 0,
-  "days_held": 7,
+  "days_fresh": 3,
+  "days_held": 4,
   "days_failed": 0,
   "days": [
     {
       "date": "2026-12-17",
       "model": "UK4",
       "source_model": "UK4",
-      "status": "carried",
-      "fetched_utc": "2026-12-17T10:31:06Z"
+      "status": "ok",
+      "fetched_utc": "2026-12-17T21:29:19Z"
     },
     {
       "date": "2026-12-18",
       "model": "UK4+1",
       "source_model": "UK4+1",
-      "status": "carried",
-      "fetched_utc": "2026-12-17T10:31:06Z"
+      "status": "ok",
+      "fetched_utc": "2026-12-17T21:29:19Z"
     },
     {
       "date": "2026-12-19",
       "model": "UK4+2",
       "source_model": "UK4+2",
-      "status": "carried",
-      "fetched_utc": "2026-12-17T10:31:06Z"
+      "status": "ok",
+      "fetched_utc": "2026-12-17T21:29:19Z"
     },
     {
       "date": "2026-12-20",
