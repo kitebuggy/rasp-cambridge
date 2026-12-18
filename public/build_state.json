@@ -1,60 +1,60 @@
 {
-  "generated_utc": "2026-12-17T21:29:24Z",
-  "run_date": "2026-12-17",
+  "generated_utc": "2026-12-18T00:59:14Z",
+  "run_date": "2026-12-18",
   "complete": true,
   "days_ok": 7,
-  "days_fresh": 3,
-  "days_held": 4,
+  "days_fresh": 6,
+  "days_held": 1,
   "days_failed": 0,
   "days": [
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "model": "UK4",
       "source_model": "UK4",
       "status": "ok",
-      "fetched_utc": "2026-12-17T21:29:19Z"
-    },
-    {
-      "date": "2026-12-18",
-      "model": "UK4+1",
-      "source_model": "UK4+1",
-      "status": "ok",
-      "fetched_utc": "2026-12-17T21:29:19Z"
+      "fetched_utc": "2026-12-18T00:59:07Z"
     },
     {
       "date": "2026-12-19",
-      "model": "UK4+2",
-      "source_model": "UK4+2",
+      "model": "UK4+1",
+      "source_model": "UK4+1",
       "status": "ok",
-      "fetched_utc": "2026-12-17T21:29:19Z"
+      "fetched_utc": "2026-12-18T00:59:07Z"
     },
     {
       "date": "2026-12-20",
-      "model": "UK12+3",
-      "source_model": "UK12+3",
-      "status": "cached",
-      "fetched_utc": "2026-12-17T10:31:06Z"
+      "model": "UK4+2",
+      "source_model": "UK4+2",
+      "status": "ok",
+      "fetched_utc": "2026-12-18T00:59:07Z"
     },
     {
       "date": "2026-12-21",
-      "model": "UK12+4",
-      "source_model": "UK12+4",
-      "status": "cached",
-      "fetched_utc": "2026-12-17T10:31:06Z"
+      "model": "UK12+3",
+      "source_model": "UK12+3",
+      "status": "ok",
+      "fetched_utc": "2026-12-18T00:59:07Z"
     },
     {
       "date": "2026-12-22",
+      "model": "UK12+4",
+      "source_model": "UK12+4",
+      "status": "ok",
+      "fetched_utc": "2026-12-18T00:59:07Z"
+    },
+    {
+      "date": "2026-12-23",
       "model": "UK12+5",
-      "source_model": "UK12+5",
+      "source_model": "UK12+6",
       "status": "cached",
       "fetched_utc": "2026-12-17T10:31:06Z"
     },
     {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "model": "UK12+6",
       "source_model": "UK12+6",
-      "status": "cached",
-      "fetched_utc": "2026-12-17T10:31:06Z"
+      "status": "ok",
+      "fetched_utc": "2026-12-18T00:59:07Z"
     }
   ]
 }
