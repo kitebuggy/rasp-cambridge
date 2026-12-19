@@ -1,60 +1,59 @@
 {
-  "generated_utc": "2026-12-18T23:04:06Z",
-  "run_date": "2026-12-18",
-  "complete": true,
-  "days_ok": 7,
-  "days_fresh": 2,
-  "days_held": 5,
-  "days_failed": 0,
+  "generated_utc": "2026-12-19T02:38:28Z",
+  "run_date": "2026-12-19",
+  "complete": false,
+  "days_ok": 6,
+  "days_fresh": 0,
+  "days_held": 6,
+  "days_failed": 1,
   "days": [
     {
-      "date": "2026-12-18",
-      "model": "UK4",
-      "source_model": "UK4",
-      "status": "ok",
-      "fetched_utc": "2026-12-18T23:04:04Z"
-    },
-    {
       "date": "2026-12-19",
-      "model": "UK4+1",
+      "model": "UK4",
       "source_model": "UK4+1",
-      "status": "ok",
+      "status": "carried",
       "fetched_utc": "2026-12-18T23:04:04Z"
     },
     {
       "date": "2026-12-20",
-      "model": "UK4+2",
+      "model": "UK4+1",
       "source_model": "UK4+2",
-      "status": "cached",
+      "status": "carried",
       "fetched_utc": "2026-12-18T19:15:00Z"
     },
     {
       "date": "2026-12-21",
-      "model": "UK12+3",
+      "model": "UK4+2",
       "source_model": "UK12+3",
-      "status": "cached",
+      "status": "carried",
       "fetched_utc": "2026-12-18T19:15:00Z"
     },
     {
       "date": "2026-12-22",
-      "model": "UK12+4",
+      "model": "UK12+3",
       "source_model": "UK12+4",
       "status": "cached",
       "fetched_utc": "2026-12-18T19:15:00Z"
     },
     {
       "date": "2026-12-23",
-      "model": "UK12+5",
+      "model": "UK12+4",
       "source_model": "UK12+5",
-      "status": "cached",
+      "status": "carried",
       "fetched_utc": "2026-12-18T07:10:49Z"
     },
     {
       "date": "2026-12-24",
-      "model": "UK12+6",
+      "model": "UK12+5",
       "source_model": "UK12+6",
       "status": "cached",
       "fetched_utc": "2026-12-18T07:10:49Z"
+    },
+    {
+      "date": "2026-12-25",
+      "model": "UK12+6",
+      "status": "intercepted",
+      "reason": "not a PNG - HTTP 200; content-type text/html; 11975 bytes; title \"One moment, please...\"; text \"(function(){ setTimeout(function(){ window.location.reload(); }, 5000); }()) One moment, please... .spinner { -webkit-animation: spin 1s ease-out; animation: spin 1s ease-out; } @keyframes spin { 0% {\""
     }
   ]
 }
